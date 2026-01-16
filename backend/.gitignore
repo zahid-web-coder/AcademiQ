@@ -1,0 +1,27 @@
+# Environments
+venv/
+.env
+
+# Models
+models/t5-small/
+*.safetensors
+*.bin
+*.pt
+*.h5
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
